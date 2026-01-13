@@ -1,0 +1,14 @@
+MemoryEfficientLogAnalyzer/
+│
+├── README.md               <-- The "Face" of your project (Documentation)
+├── main.py                 <-- The entry point (run this file)
+├── .gitignore              <-- Tells git what to ignore (like __pycache__)
+│
+├── src/                    <-- Source Code (The brain)
+│   ├── __init__.py         <-- Makes this a package
+│   ├── models.py           <-- Put 'LogEntry' class here
+│   └── analyzer.py         <-- Put 'LogAnalyzer' class here
+│
+└── tests/                  <-- Unit Tests (Crucial for "Professional" status)
+    ├── __init__.py
+    └── test_analyzer.py    <-- Testing your code automatically
